@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Generated Reports
+python-engine/test-output.json
+python-engine/compliance_report.json
+python-engine/final_report.json
+
+# Uploads
+backend/uploads/*
+
+# XAMPP
+xampp/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
