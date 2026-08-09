@@ -1,27 +1,2 @@
 # Aura-AST
-
-Curriculum-Aware Code Verification & AI Ethics Audit Engine
-
-## Features
-
-- Python AST Analysis
-- Curriculum Compliance Scoring
-- Audit Report Generation
-- Topic Detection
-- PHP + Python Integration
-- MySQL Storage
-
-## Tech Stack
-
-Frontend:
-- React (Coming Soon)
-
-Backend:
-- PHP
-- Python
-- MySQL
-
-AI Engine:
-- AST Analysis
-- Compliance Engine
-- Audit Report Generator
+AURA-AST is an AI-powered academic code auditing platform that uses Abstract Syntax Tree (AST) analysis to inspect Python projects, detect AI/ML implementations, evaluate curriculum compliance, and generate automated reports. It helps educators review student submissions faster, accurately, and consistently.
